@@ -1,0 +1,1 @@
+{"name":"nagram","version":"1.0.0","dependencies":{"@capacitor/core":"^7","@capacitor/android":"^7","@capacitor/filesystem":"^7","@capacitor/share":"^7","html2canvas":"1.4.1"},"devDependencies":{"@capacitor/cli":"^7","@capacitor/assets":"^3"}}
